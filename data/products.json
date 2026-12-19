@@ -1,0 +1,459 @@
+{
+  "store": "Sports Shoes Store",
+  "currency": "USD",
+  "features": [
+    {
+      "id": 1,
+      "name": "Basketball Shoes",
+      "slug": "basketball-shoes",
+      "brand": null,
+      "category": "basketball",
+      "images": [
+        "../images/1-1.png",
+        "../images/1-2.png",
+        "../images/1-3.png",
+        "../images/1-4.png"
+      ],
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "colors": [
+        "#fff",
+        "#000"
+      ],
+      "price": 179.99,
+      "discount": 0.16,
+      "description": "Built for the pace and movement of the basketball court, this shoe pairs a sporty profile with a supportive feel for quick changes of direction, short sprints and everyday training. Its versatile look also makes it an easy choice for off-court casual outfits."
+    },
+    {
+      "id": 2,
+      "name": "Peak DH3 Mens",
+      "slug": "peak-dh3-mens",
+      "brand": "Peak",
+      "category": "basketball",
+      "images": [
+        "../images/2-1.png",
+        "../images/2-2.png",
+        "../images/2-3.png",
+        "../images/2-4.png"
+      ],
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "colors": [
+        "#ADD8E6",
+        "#9400D3"
+      ],
+      "price": 158.55,
+      "discount": 0.18,
+      "description": "The Peak DH3 is a basketball-focused design made for players who need a secure, court-ready feel. Its athletic shape suits fast footwork, stops and direction changes, while the bold color options give it a standout look on and off the court."
+    },
+    {
+      "id": 3,
+      "name": "Fun-Running VII",
+      "slug": "fun-running-vii",
+      "brand": null,
+      "category": "running",
+      "images": [
+        "../images/3-1.png",
+        "../images/3-2.png",
+        "../images/3-3.png",
+        "../images/3-4.png"
+      ],
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "colors": [
+        "#fff",
+        "#E92E30",
+        "#000"
+      ],
+      "price": 146.55,
+      "discount": 0.2,
+      "description": "A versatile running-style shoe for daily movement, light training and relaxed walks. The streamlined athletic silhouette keeps the look energetic, making it a practical option for active days when you want a sporty shoe that is easy to style."
+    },
+    {
+      "id": 4,
+      "name": "2.0 INK Sport Running",
+      "slug": "2-0-ink-sport-running",
+      "brand": null,
+      "category": "running",
+      "images": [
+        "../images/4-1.png",
+        "../images/4-2.png",
+        "../images/4-3.png",
+        "../images/4-4.png"
+      ],
+      "sizes": [
+        "S",
+        "L"
+      ],
+      "colors": [
+        "#0f0",
+        "#fff"
+      ],
+      "price": 132.66,
+      "discount": 0.1,
+      "description": "Designed with a sporty running-inspired profile, this pair is suited to everyday activity, casual workouts and walking. Its simple athletic styling makes it an easy addition to a relaxed sportswear wardrobe."
+    },
+    {
+      "id": 5,
+      "name": "Asics Metarise",
+      "slug": "asics-metarise",
+      "brand": "ASICS",
+      "category": "volleyball",
+      "images": [
+        "../images/5-1.png",
+        "../images/5-2.png",
+        "../images/5-3.png"
+      ],
+      "sizes": [
+        "L"
+      ],
+      "colors": [
+        "#FF5821",
+        "#00008B"
+      ],
+      "price": 276.88,
+      "discount": 0.0,
+      "description": "The ASICS METARISE is a specialist volleyball shoe developed to support explosive play at the net, particularly jumping and quick transitions. Its MONO-SOCK upper and DYNAWRAP support structure help create a secure fit, while FLYTEFOAM Propel cushioning and RISETRUSS technology are designed to support responsive take-offs. "
+    },
+    {
+      "id": 6,
+      "name": "Wave MIZUNO Lightning",
+      "slug": "mizuno-wave-lightning",
+      "brand": "Mizuno",
+      "category": "volleyball",
+      "images": [
+        "../images/6-1.png",
+        "../images/6-2.png",
+        "../images/6-3.png",
+        "../images/6-4.png"
+      ],
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "colors": [
+        "#0373B9",
+        "#E72835",
+        "#fff",
+        "#32487B"
+      ],
+      "price": 178.25,
+      "discount": 0.12,
+      "description": "Part of Mizuno's Wave Lightning volleyball line, this court shoe is made for agile players who move quickly between attacking, defending and covering the court. Its lightweight, performance-oriented design is intended for indoor volleyball, where grip, stability and fast movement matter."
+    },
+    {
+      "id": 7,
+      "name": "Vapor Cage 4",
+      "slug": "nikecourt-vapor-cage-4",
+      "brand": "Nike",
+      "category": "tennis",
+      "images": [
+        "../images/7-1.png",
+        "../images/7-2.png"
+      ],
+      "sizes": [
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "#9CDFE2",
+        "#fff"
+      ],
+      "price": 135.0,
+      "discount": 0.12,
+      "description": "The NikeCourt Air Zoom Vapor Cage 4 is built for demanding hard-court tennis. Durable materials reinforce high-wear areas, a wraparound fit system helps secure the foot during lateral movement, and a forefoot Zoom Air unit adds responsive cushioning for intense rallies and quick recovery steps."
+    },
+    {
+      "id": 8,
+      "name": "Don Issue 3",
+      "slug": "adidas-don-issue-3",
+      "brand": "adidas",
+      "category": "basketball",
+      "images": [
+        "../images/8-1.png",
+        "../images/8-2.png",
+        "../images/8-3.png"
+      ],
+      "sizes": [
+        "M",
+        "XL"
+      ],
+      "colors": [
+        "#000",
+        "#4A4680",
+        "#930621"
+      ],
+      "price": 176.0,
+      "discount": 0.13,
+      "description": "The adidas D.O.N. Issue #3, inspired by basketball player Donovan Mitchell, is designed for dynamic court play. Its lightweight Lightstrike midsole and grippy multidirectional outsole are intended to help players stay responsive through cuts, drives and quick changes of pace."
+    },
+    {
+      "id": 9,
+      "name": "Babolat JET",
+      "slug": "babolat-jet",
+      "brand": "Babolat",
+      "category": "tennis",
+      "images": [
+        "../images/9-1.png",
+        "../images/9-2.png",
+        "../images/9-3.png"
+      ],
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "colors": [
+        "#fff",
+        "#0f0"
+      ],
+      "price": 135.0,
+      "discount": 0.13,
+      "description": "The Babolat JET line is made for tennis players who value a light, agile feel around the court. Its performance-focused shape is suited to quick footwork, lateral movement and fast transitions between baseline and net."
+    },
+    {
+      "id": 10,
+      "name": "Dita STBL 750",
+      "slug": "dita-stbl-750",
+      "brand": "Dita",
+      "category": "field-hockey",
+      "images": [
+        "../images/10-1.png",
+        "../images/10-2.png"
+      ],
+      "sizes": [
+        "S"
+      ],
+      "colors": [
+        "#ADADAD"
+      ],
+      "price": 135.0,
+      "discount": 0.12,
+      "description": "Dita is known for field-hockey equipment, and the STBL 750 is presented here as a hockey-inspired sports shoe. Its athletic profile is suited to players looking for footwear with a focused, on-pitch look. Check the exact outsole and surface compatibility against the pair you have before use."
+    },
+    {
+      "id": 11,
+      "name": "Triumph 19 Women",
+      "slug": "saucony-triumph-19-women",
+      "brand": "Saucony",
+      "category": "running",
+      "images": [
+        "../images/11-1.png",
+        "../images/11-2.png",
+        "../images/11-3.png"
+      ],
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "colors": [
+        "#000",
+        "#A94F8A",
+        "#fff"
+      ],
+      "price": 215.0,
+      "discount": 0.12,
+      "description": "The women's Saucony Triumph 19 is a cushioned road-running shoe made for comfortable everyday miles and longer runs. Its PWRRUN+ cushioning delivers a plush, responsive ride, while the FORMFIT design is shaped to create a more personalised fit around the foot."
+    },
+    {
+      "id": 12,
+      "name": "Triumph 19 Men",
+      "slug": "saucony-triumph-19-men",
+      "brand": "Saucony",
+      "category": "running",
+      "images": [
+        "../images/12-1.png",
+        "../images/12-2.png",
+        "../images/12-3.png"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "#fff",
+        "#00f",
+        "#000"
+      ],
+      "price": 243.0,
+      "discount": 0.0,
+      "description": "The men's Saucony Triumph 19 is a premium daily road-running shoe designed around soft, durable comfort. PWRRUN+ cushioning provides a plush and responsive underfoot feel, while FORMFIT construction helps the upper wrap the foot for a secure, personalised fit on everyday and long-distance runs."
+    },
+    {
+      "id": 13,
+      "name": "On Cloudflyer Men",
+      "slug": "on-cloudflyer-men",
+      "brand": "On",
+      "category": "running",
+      "images": [
+        "../images/13-1.png",
+        "../images/13-2.png",
+        "../images/13-3.png"
+      ],
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "colors": [
+        "#3F4A58",
+        "#B3B9B2",
+        "#DDDDD2"
+      ],
+      "price": 213.0,
+      "discount": 0.0,
+      "description": "The On Cloudflyer is a supportive road-running shoe created for runners who want a stable, cushioned feel during regular training. Its signature CloudTec cushioning and structured design are intended to soften impact and provide dependable comfort across everyday miles."
+    },
+    {
+      "id": 14,
+      "name": "Aero Wave 19",
+      "slug": "aero-wave-19",
+      "brand": null,
+      "category": "running",
+      "images": [
+        "../images/14-1.png",
+        "../images/14-2.png",
+        "../images/14-3.png"
+      ],
+      "sizes": [
+        "S"
+      ],
+      "colors": [
+        "#E52940"
+      ],
+      "price": 188.25,
+      "discount": 0.0,
+      "description": "A running-inspired athletic shoe with a streamlined profile for active days, casual training and everyday wear. Its bold styling gives it a sporty appearance that works just as naturally with workout clothing as with relaxed casual outfits."
+    },
+    {
+      "id": 15,
+      "name": "NIKE Women's Hyperace",
+      "slug": "nike-womens-hyperace",
+      "brand": "Nike",
+      "category": "volleyball",
+      "images": [
+        "../images/15-1.png",
+        "../images/15-2.png",
+        "../images/15-3.png",
+        "../images/15-4.png"
+      ],
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "colors": [
+        "#000",
+        "#008A68",
+        "#B42D32",
+        "#32487B"
+      ],
+      "price": 178.25,
+      "discount": 0.12,
+      "description": "Nike HyperAce volleyball footwear is designed for the quick reactions and repeated movements of indoor court play. Its court-focused shape is suited to jumping, landing and moving laterally to reach the ball, making it a practical choice for volleyball training and matches."
+    },
+    {
+      "id": 16,
+      "name": "NIKE Man's Hyperace",
+      "slug": "nike-mens-hyperace",
+      "brand": "Nike",
+      "category": "volleyball",
+      "images": [
+        "../images/16-1.png",
+        "../images/16-2.png"
+      ],
+      "sizes": [
+        "M",
+        "XL"
+      ],
+      "colors": [
+        "#FCDA9F",
+        "#DCC4AA"
+      ],
+      "price": 188.0,
+      "discount": 0.15,
+      "description": "Nike HyperAce volleyball footwear is made for the demands of indoor court movement, including fast lateral steps, jumps and quick changes of direction. The athletic design offers a match-ready look for players who want dedicated court shoes for practice and competition."
+    }
+  ],
+  "latest": [
+    {
+      "id": 17,
+      "name": "New Nike Black Airmax Shoes",
+      "slug": "nike-black-air-max",
+      "brand": "Nike",
+      "category": "lifestyle",
+      "images": [
+        "../images/17-1.png",
+        "../images/17-2.png",
+        "../images/17-3.png",
+        "../images/17-4.png"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "#000"
+      ],
+      "price": 120.0,
+      "discount": 0.0,
+      "description": "A black Nike Air Max-inspired sneaker that brings a clean, versatile look to everyday outfits. The dark colorway is easy to pair with casual and sportswear, making it a straightforward choice for daily wear. Exact cushioning and construction details depend on the specific Air Max model."
+    },
+    {
+      "id": 18,
+      "name": "New Nike White Airmax Shoes",
+      "slug": "nike-white-air-max",
+      "brand": "Nike",
+      "category": "lifestyle",
+      "images": [
+        "../images/18-1.png",
+        "../images/18-2.png",
+        "../images/18-3.png",
+        "../images/18-4.png"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "#fff"
+      ],
+      "price": 140.0,
+      "discount": 0.2,
+      "description": "A white Nike Air Max-inspired sneaker with a fresh, minimal look that works across casual outfits and everyday styling. Its clean colorway makes it easy to combine with a wide range of colors. The precise Air cushioning setup varies by the specific model."
+    },
+    {
+      "id": 19,
+      "name": "New Nike Mix Airmax Shoes",
+      "slug": "nike-mix-air-max",
+      "brand": "Nike",
+      "category": "lifestyle",
+      "images": [
+        "../images/19-1.png",
+        "../images/19-2.png",
+        "../images/19-3.png",
+        "../images/19-4.png"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "#fff"
+      ],
+      "price": 160.0,
+      "discount": 0.2,
+      "description": "A Nike Air Max-inspired sneaker with a mixed-color look designed to add contrast to casual and sportswear outfits. It offers a versatile everyday style for people who want a more expressive alternative to a plain neutral sneaker. Exact model features should be confirmed from the shoe's product label."
+    }
+  ]
+}
